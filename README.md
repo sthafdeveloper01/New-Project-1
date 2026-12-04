@@ -2,6 +2,8 @@
 
 # AlphaFold 3
 
+---
+
 This package provides an implementation of the inference pipeline of
 AlphaFold 3. See below for how to access the model parameters. You may only use
 AlphaFold 3 model parameters if received directly from Google. Use is subject to
@@ -47,6 +49,8 @@ and are subject to the same terms of use as the original AlphaFold 3 model
 parameters. See
 [google-deepmind/alphaprotein-novo](https://github.com/google-deepmind/alphaprotein-novo)
 for more details.
+
+---
 
 ## Installation and Running Your First Prediction
 
