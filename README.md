@@ -29,6 +29,8 @@ For commercial use, AlphaFold 3 is available via
 If you have any questions, please contact the AlphaFold team at
 [alphafold@google.com](mailto:alphafold@google.com).
 
+---
+
 ## Obtaining Model Parameters
 
 This repository contains all necessary code for AlphaFold 3 inference. You can
@@ -173,6 +175,8 @@ AlphaFold 3 uses the following separate libraries and packages:
 *   [tqdm](https://github.com/tqdm/tqdm)
 
 We thank all their contributors and maintainers!
+
+---
 
 ## Get in Touch
 
