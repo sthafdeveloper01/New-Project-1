@@ -19,6 +19,8 @@ paper.
 Please also refer to the Supplementary Information for a detailed description of
 the method.
 
+---
+
 AlphaFold 3 is also available at
 [alphafoldserver.com](https://alphafoldserver.com) for non-commercial use,
 though with a more limited set of ligands and covalent modifications.
@@ -58,6 +60,8 @@ for more details.
 
 See the [installation documentation](docs/installation.md).
 
+---
+
 Once you have installed AlphaFold 3, you can test your setup using e.g. the
 following input JSON file named `fold_input.json`:
 
@@ -93,6 +97,7 @@ docker run -it \
     --model_dir=/root/models \
     --output_dir=/root/af_output
 ```
+---
 
 There are various flags that you can pass to the `run_alphafold.py` command, to
 list them all run `python run_alphafold.py --help`. Two fundamental flags that
